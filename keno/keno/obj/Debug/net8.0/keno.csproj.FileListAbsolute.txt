@@ -1,0 +1,14 @@
+C:\Users\balogh.david.laszlo\Documents\bd\prog\keno\keno\bin\Debug\net8.0\keno.exe
+C:\Users\balogh.david.laszlo\Documents\bd\prog\keno\keno\bin\Debug\net8.0\keno.deps.json
+C:\Users\balogh.david.laszlo\Documents\bd\prog\keno\keno\bin\Debug\net8.0\keno.runtimeconfig.json
+C:\Users\balogh.david.laszlo\Documents\bd\prog\keno\keno\bin\Debug\net8.0\keno.dll
+C:\Users\balogh.david.laszlo\Documents\bd\prog\keno\keno\bin\Debug\net8.0\keno.pdb
+C:\Users\balogh.david.laszlo\Documents\bd\prog\keno\keno\obj\Debug\net8.0\keno.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\balogh.david.laszlo\Documents\bd\prog\keno\keno\obj\Debug\net8.0\keno.AssemblyInfoInputs.cache
+C:\Users\balogh.david.laszlo\Documents\bd\prog\keno\keno\obj\Debug\net8.0\keno.AssemblyInfo.cs
+C:\Users\balogh.david.laszlo\Documents\bd\prog\keno\keno\obj\Debug\net8.0\keno.csproj.CoreCompileInputs.cache
+C:\Users\balogh.david.laszlo\Documents\bd\prog\keno\keno\obj\Debug\net8.0\keno.dll
+C:\Users\balogh.david.laszlo\Documents\bd\prog\keno\keno\obj\Debug\net8.0\refint\keno.dll
+C:\Users\balogh.david.laszlo\Documents\bd\prog\keno\keno\obj\Debug\net8.0\keno.pdb
+C:\Users\balogh.david.laszlo\Documents\bd\prog\keno\keno\obj\Debug\net8.0\keno.genruntimeconfig.cache
+C:\Users\balogh.david.laszlo\Documents\bd\prog\keno\keno\obj\Debug\net8.0\ref\keno.dll
